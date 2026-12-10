@@ -10,7 +10,8 @@
 <p align="center"> <img width="2398" height="1854" alt="image" src="https://github.com/user-attachments/assets/a19a0140-76fd-4c5c-a7d7-f250022e2002" />
 </p>
 
-<p align="center"> ───── ‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙  ───── </p>
+<p align="center"> <img width="1146" height="140" alt="image" src="https://github.com/user-attachments/assets/531a5abd-f172-444f-b223-5a51bcdfa31a" />
+ </p>
 
 <p align="center"> <img width="142" height="35" alt="image" src="https://github.com/user-attachments/assets/b0d04dbe-58df-4803-abc0-52558b12775d" />
 
