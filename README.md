@@ -13,23 +13,22 @@
 <p align="center"> <img width="1146" height="140" alt="image" src="https://github.com/user-attachments/assets/531a5abd-f172-444f-b223-5a51bcdfa31a" />
  </p>
 
-<p align="center"> <img width="142" height="35" alt="image" src="https://github.com/user-attachments/assets/b0d04dbe-58df-4803-abc0-52558b12775d" />
+<p align="center"> <img width="658" height="22" alt="image" src="https://github.com/user-attachments/assets/d330d217-58ea-4c0d-a58d-f250d9dd55cd" />
 
 </p> 
-<p align="center"><img width="826" height="30" alt="image" src="https://github.com/user-attachments/assets/66228a8b-2c02-4693-b047-b670c6710dd7" />
+<p align="center"> this is lowkey a wip plz dont kill me ok bye
 
 
- <p align="center"><img width="872" height="30" alt="image" src="https://github.com/user-attachments/assets/f45a6c3f-bf8d-4968-bbc0-3d53a8532c37" />
- 
+ <p align="center"> <img width="588" height="28" alt="image" src="https://github.com/user-attachments/assets/429d6f92-b3f4-48fb-a361-1d8b2eaa0f3a" />
 
-<p align="center"> <img width="544" height="30" alt="image" src="https://github.com/user-attachments/assets/2f321787-0320-409e-85c5-5524019fa0de" />
+
+<p align="center">
 
  </p>
-<p align="center"> <img width="1000" height="30" alt="image" src="https://github.com/user-attachments/assets/d5bd34b0-e101-4ac8-a95d-b46c7838569e" />
+<p align="center">
  </p>
 
-<p align="center"><img width="502" height="44" alt="image" src="https://github.com/user-attachments/assets/d557c7e5-3c46-4908-a713-5a3a29baedcc" /> </p>
-
+<p align="center">
 
 
 
