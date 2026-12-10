@@ -1,13 +1,13 @@
-<p align="center"> <img width="405" height="65" alt="image" src="https://github.com/user-attachments/assets/be0b22a7-8002-4f2b-acd1-574788df68d6" />
+<p align="center"><img width="512" height="69" alt="image" src="https://github.com/user-attachments/assets/11e54258-412b-45b9-bc51-d9f31d0332d7" />
+
  </p>
-<p align="center"> <img width="100" height="31" alt="text-1762986908810" src="https://github.com/user-attachments/assets/62167960-7d13-4b1c-8dce-d18670d50f7d" /></p>
+<p align="center"> <img width="294" height="32" alt="image" src="https://github.com/user-attachments/assets/b6e19394-37ad-459c-95a9-87c3b5345170" />
+ </p>
 
-<p align="center">  </p>
 
+<p align="center"> <img width="650" height="25" alt="image" src="https://github.com/user-attachments/assets/ffa6f493-f503-4276-bd88-734425d25536" />
 
-<p align="center"> <img width="862" height="25" alt="image" src="https://github.com/user-attachments/assets/3071b570-3ad3-4cd1-8613-91c9ccb32c11" />
-
-<p align="center"> <img width="338" height="389" alt="16060998c19ab9ff744eece58be6761a(1)" src="https://github.com/user-attachments/assets/14bca859-21aa-4d8c-bc4c-9566186d8c55" />
+<p align="center"> <img width="2398" height="1854" alt="image" src="https://github.com/user-attachments/assets/a19a0140-76fd-4c5c-a7d7-f250022e2002" />
 </p>
 
 <p align="center"> ───── ‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙  ───── </p>
