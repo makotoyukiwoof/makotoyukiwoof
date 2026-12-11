@@ -16,7 +16,7 @@
 <p align="center"> <img width="658" height="22" alt="image" src="https://github.com/user-attachments/assets/d330d217-58ea-4c0d-a58d-f250d9dd55cd" />
 
 </p> 
-<p align="center"> this is lowkey a wip plz dont kill me ok bye
+<p align="center"> <img width="1472" height="980" alt="image" src="https://github.com/user-attachments/assets/158893f5-99cf-4dc3-a701-61673fb127be" />
 
 
  <p align="center"> <img width="588" height="28" alt="image" src="https://github.com/user-attachments/assets/429d6f92-b3f4-48fb-a361-1d8b2eaa0f3a" />
