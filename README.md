@@ -18,10 +18,6 @@
 </p> 
 <p align="center"> <img width="1472" height="980" alt="image" src="https://github.com/user-attachments/assets/158893f5-99cf-4dc3-a701-61673fb127be" />
 
-
- <p align="center"> <img width="588" height="28" alt="image" src="https://github.com/user-attachments/assets/429d6f92-b3f4-48fb-a361-1d8b2eaa0f3a" />
-
-
 <p align="center">
 
  </p>
